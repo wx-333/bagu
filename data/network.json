@@ -29,7 +29,7 @@
         },
         {
           "question": "讲一下计算机网络？",
-          "answer": "计算机网络是指将多台计算机通过通信设备互联起来，实现资源共享和信息传递的系统。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为 OD 面经同学 1 一面面试原题：说一些 OSI 七层参考模型\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的京东面经同学 2  后端面试原题：TCP三次握手四次挥手工作在哪一层？\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的京东面经同学 5 Java 后端技术一面面试原题：让自己讲一下网络"
+          "answer": "计算机网络是指将多台计算机通过通信设备互联起来，实现资源共享和信息传递的系统。"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "id": "network-003",
       "section": "基础",
       "question": "那么数据在各层之间是怎么传输的呢？",
-      "answer": "对于发送方而言，从上层到下层层层包装，对于接收方而言，从下层到上层，层层解开包装。\n\n- 发送方的应用进程向接收方的应用进程传送数据\n- AP 先将数据交给本主机的应用层，应用层加上本层的控制信息 H5 就变成了下一层的数据单元\n- 传输层收到这个数据单元后，加上本层的控制信息 H4，再交给网络层，成为网络层的数据单元\n- 到了数据链路层，控制信息被分成两部分，分别加到本层数据单元的首部（H2）和尾部（T2）\n- 最后的物理层，进行比特流的传输\n\n这个过程类似写信，写一封信，每到一层，就加一个信封，写一些地址的信息。到了目的地之后，又一层层解封，传向下一个目的地。\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": "对于发送方而言，从上层到下层层层包装，对于接收方而言，从下层到上层，层层解开包装。\n\n- 发送方的应用进程向接收方的应用进程传送数据\n- AP 先将数据交给本主机的应用层，应用层加上本层的控制信息 H5 就变成了下一层的数据单元\n- 传输层收到这个数据单元后，加上本层的控制信息 H4，再交给网络层，成为网络层的数据单元\n- 到了数据链路层，控制信息被分成两部分，分别加到本层数据单元的首部（H2）和尾部（T2）\n- 最后的物理层，进行比特流的传输\n\n这个过程类似写信，写一封信，每到一层，就加一个信封，写一些地址的信息。到了目的地之后，又一层层解封，传向下一个目的地。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -55,7 +55,7 @@
       "subQuestions": [
         {
           "question": "各个过程都使用了哪些协议？",
-          "answer": "> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动商业化一面的原题：url 请求的全过程（要求详细）\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 9 飞书后端技术一面面试原题：输入 URL 会发生什么\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 8 Java 后端实习一面面试原题：浏览器键入网址全过程\n> 4. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学19番茄小说一面面试原题：键入url到页面显示的流程\n> 5. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的理想汽车面经同学 2 一面面试原题：输入www.baidu.com到浏览器显示出来的过程"
+          "answer": ""
         }
       ]
     },
@@ -63,7 +63,7 @@
       "id": "network-005",
       "section": "网络综合",
       "question": "说说 DNS 的解析过程？",
-      "answer": "DNS 的全称是 **Domain Name System**，也就是域名解析系统，它可以将域名映射到对应的 IP 地址上，比如说我们访问 www.javabetter.cn，实际上访问的是我在阿里云上一台丐版服务器，它的 IP 地址是 xxx.xxx.xxx.xxx。\n\n当然了，也可以通过 IP 地址直接访问服务器，但不方便记忆，所以就有了域名系统。一个好的域名可以卖好多好多钱，像 javabetter.cn 这个域名，一年需要 39 块钱。\n\n域名到 IP 之间的映射，就需要 DNS 来完成。\n\n我来说说 DNS 的解析过程吧：\n\n假设我们在浏览器地址栏里键入了 [paicoding.com](https://paicoding.com)：\n\n浏览器会首先检查自己的缓存中是否有这个域名对应的 IP 地址，如果有，直接返回；如果没有，进入下一步。\n\n检查本地 DNS 缓存是否有该域名的记录。如果没有，向**根域名服务器**发送请求，根域名服务器将请求指向更具体的服务，如 `com` 顶级域名服务器。\n\n顶级域名服务器再将请求指向权限域名服务器，通常由域名注册机构直接管理，`paicoding.com`是在阿里云上注册的，所以阿里云会提供对应的 DNS 解析服务，将域名和阿里云服务器绑定起来。\n\n最终，浏览器使用获得的 IP 地址发起一个 HTTP 请求到目标服务器，然后该服务器返回所请求的网页内容。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为面经同学 6 Java  通用软件开发一面面试原题：说说 DNS 的解析过程",
+      "answer": "DNS 的全称是 **Domain Name System**，也就是域名解析系统，它可以将域名映射到对应的 IP 地址上，比如说我们访问 www.javabetter.cn，实际上访问的是我在阿里云上一台丐版服务器，它的 IP 地址是 xxx.xxx.xxx.xxx。\n\n当然了，也可以通过 IP 地址直接访问服务器，但不方便记忆，所以就有了域名系统。一个好的域名可以卖好多好多钱，像 javabetter.cn 这个域名，一年需要 39 块钱。\n\n域名到 IP 之间的映射，就需要 DNS 来完成。\n\n我来说说 DNS 的解析过程吧：\n\n假设我们在浏览器地址栏里键入了 paicoding.com：\n\n浏览器会首先检查自己的缓存中是否有这个域名对应的 IP 地址，如果有，直接返回；如果没有，进入下一步。\n\n检查本地 DNS 缓存是否有该域名的记录。如果没有，向**根域名服务器**发送请求，根域名服务器将请求指向更具体的服务，如 `com` 顶级域名服务器。\n\n顶级域名服务器再将请求指向权限域名服务器，通常由域名注册机构直接管理，`paicoding.com`是在阿里云上注册的，所以阿里云会提供对应的 DNS 解析服务，将域名和阿里云服务器绑定起来。\n\n最终，浏览器使用获得的 IP 地址发起一个 HTTP 请求到目标服务器，然后该服务器返回所请求的网页内容。",
       "subQuestions": []
     },
     {
@@ -77,7 +77,7 @@
       "id": "network-007",
       "section": "网络综合",
       "question": "平常有抓包吗（补充）？",
-      "answer": ">2024 年 12 月 25 日新增\n\n我平常使用最多的就是 chrome 浏览器自带的 network 面板了，可以看到请求的时间、请求的信息，以及响应信息。\n\n更专业的还有 fidder、wireshark 等工具。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：平时，你是用什么来抓包呢。\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": ">2024 年 12 月 25 日新增\n\n我平常使用最多的就是 chrome 浏览器自带的 network 面板了，可以看到请求的时间、请求的信息，以及响应信息。\n\n更专业的还有 fidder、wireshark 等工具。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -88,7 +88,7 @@
       "subQuestions": [
         {
           "question": "说一下 301 和 302 的区别？",
-          "answer": "- 301：永久性移动，请求的资源已被永久移动到新位置。服务器返回此响应时，会返回新的资源地址。\n- 302：临时性性移动，服务器从另外的地址响应资源，但是客户端还应该使用这个地址。\n\n用一个比喻，301 就是嫁人的新垣结衣，302 就是有男朋友的长泽雅美。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 13 Java 后端二面面试原题：http 的响应号有哪些\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTP的状态码"
+          "answer": "- 301：永久性移动，请求的资源已被永久移动到新位置。服务器返回此响应时，会返回新的资源地址。\n- 302：临时性性移动，服务器从另外的地址响应资源，但是客户端还应该使用这个地址。\n\n用一个比喻，301 就是嫁人的新垣结衣，302 就是有男朋友的长泽雅美。"
         }
       ]
     },
@@ -100,11 +100,11 @@
       "subQuestions": [
         {
           "question": "HTTP 的 GET 方法可以实现写操作吗?",
-          "answer": "可以是可以，但是不推荐。\n\n使用 GET 执行写操作可能导致严重的安全问题，如跨站请求伪造（CSRF）。\n\n实际开发中，也应该杜绝使用 GET 方法执行写操作。在[技术派实战项目](https://javabetter.cn/zhishixingqiu/paicoding.html)中，我们会在接口上明确规定应该使用哪种请求方式。\n\n客户端一旦使用错误 ❎，将会收到一个 405 Method Not Allowed 的响应。"
+          "answer": "可以是可以，但是不推荐。\n\n使用 GET 执行写操作可能导致严重的安全问题，如跨站请求伪造（CSRF）。\n\n实际开发中，也应该杜绝使用 GET 方法执行写操作。在技术派实战项目中，我们会在接口上明确规定应该使用哪种请求方式。\n\n客户端一旦使用错误 ❎，将会收到一个 405 Method Not Allowed 的响应。"
         },
         {
           "question": "什么是幂等？幂等方法了解哪些？",
-          "answer": "幂等（Idempotence）是一个数学概念，用于描述某些操作的特性，即无论操作执行多少次，结果都是相同的。换句话说，幂等操作可以重复执行而不会改变系统状态。\n\n如果一个操作是幂等的，那么对同一资源执行该操作一次和执行多次的效果相同。\n\n在正确实现的条件下，GET、HEAD、PUT 和 DELETE 等方法都是幂等的，而 POST 方法不是。\n\n例如，`GET /pageX HTTP/1.1` 幂等的。连续调用多次，客户端接收到的结果都是一样的：\n\n```\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\n```\n\n`DELETE /idX/delete HTTP/1.1` 是幂等的，即便是不同请求之间接收到的状态码不一样：\n\n```\nDELETE /idX/delete HTTP/1.1   -> Returns 200 if idX exists\nDELETE /idX/delete HTTP/1.1   -> Returns 404 as it just got deleted\nDELETE /idX/delete HTTP/1.1   -> Returns 404\n```\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 13 Java 后端二面面试原题：http 有哪些方法，http 的 get 方法可以实现写操作吗，https 传递 url 安全吗，为什么数据在浏览器中，中间人攻击是什么\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 1 技术二面面试原题：什么是幂等？幂等方法了解哪些？\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的深信服面经同学 3 Java 后端线下一面面试原题：http请求除了get post的其他所有。"
+          "answer": "幂等（Idempotence）是一个数学概念，用于描述某些操作的特性，即无论操作执行多少次，结果都是相同的。换句话说，幂等操作可以重复执行而不会改变系统状态。\n\n如果一个操作是幂等的，那么对同一资源执行该操作一次和执行多次的效果相同。\n\n在正确实现的条件下，GET、HEAD、PUT 和 DELETE 等方法都是幂等的，而 POST 方法不是。\n\n例如，`GET /pageX HTTP/1.1` 幂等的。连续调用多次，客户端接收到的结果都是一样的：\n\n```\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\nGET /pageX HTTP/1.1\n```\n\n`DELETE /idX/delete HTTP/1.1` 是幂等的，即便是不同请求之间接收到的状态码不一样：\n\n```\nDELETE /idX/delete HTTP/1.1   -> Returns 200 if idX exists\nDELETE /idX/delete HTTP/1.1   -> Returns 404 as it just got deleted\nDELETE /idX/delete HTTP/1.1   -> Returns 404\n```"
         }
       ]
     },
@@ -112,7 +112,7 @@
       "id": "network-010",
       "section": "HTTP",
       "question": "说⼀下 GET 和 POST 的区别？",
-      "answer": "GET 请求主要用于获取数据，参数附加在 URL 中，存在长度限制，且容易被浏览器缓存，有安全风险；而 POST 请求用于提交数据，参数放在请求体中，适合提交大量或敏感的数据。\n\n另外，GET 请求是幂等的，多次请求不会改变服务器状态；而 POST 请求不是幂等的，可能对服务器数据有影响。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的京东面经同学 8 面试原题：get和post请求 \n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动同学 17 后端技术面试原题：get和post啥区别\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的虾皮面经同学 13 一面面试原题：http的get和post区别",
+      "answer": "GET 请求主要用于获取数据，参数附加在 URL 中，存在长度限制，且容易被浏览器缓存，有安全风险；而 POST 请求用于提交数据，参数放在请求体中，适合提交大量或敏感的数据。\n\n另外，GET 请求是幂等的，多次请求不会改变服务器状态；而 POST 请求不是幂等的，可能对服务器数据有影响。",
       "subQuestions": []
     },
     {
@@ -130,11 +130,11 @@
       "subQuestions": [
         {
           "question": "怎么利用多线程来下载一个数据呢？",
-          "answer": "可以采取分块下载的策略。首先，通过 HEAD 请求获取文件的总大小。然后根据文件大小和线程数，将文件进行切割。每个线程负责下载一个特定范围的数据。\n\n可以通过设置 HTTP 请求头的 Range 字段指定下载的字节区间。例如，`Range: bytes=0-1023` 表示下载文件的前 1024 字节。\n\n最后启动多线程下载。\n\n代码片段 1：获取文件大小\n\n```java\nURL url = new URL(\"https://javabetter.cn/file.zip\");\nHttpURLConnection connection = (HttpURLConnection) url.openConnection();\nconnection.setRequestMethod(\"HEAD\");\nint fileSize = connection.getContentLength(); // 获取文件大小\nconnection.disconnect();\n```\n\n代码片段 2：下载文件\n\n```java\npublic void downloadChunk(String url, int start, int end, String outputPath) {\n    try {\n        URL fileUrl = new URL(url);\n        HttpURLConnection connection = (HttpURLConnection) fileUrl.openConnection();\n        connection.setRequestProperty(\"Range\", \"bytes=\" + start + \"-\" + end);\n\n        InputStream inputStream = connection.getInputStream();\n        RandomAccessFile file = new RandomAccessFile(outputPath, \"rw\");\n        file.seek(start); // 定位到文件的相应位置\n\n        byte[] buffer = new byte[1024];\n        int bytesRead;\n        while ((bytesRead = inputStream.read(buffer)) != -1) {\n            file.write(buffer, 0, bytesRead);\n        }\n\n        file.close();\n        inputStream.close();\n        connection.disconnect();\n    } catch (IOException e) {\n        e.printStackTrace();\n    }\n}\n```\n\n代码片段 3：启动多线程下载\n\n```java\nint numThreads = 4;\nint fileSize = 100000000; // 假设文件大小为 100MB\nint chunkSize = fileSize / numThreads;\nString url = \"https://javabetter.cn/file.zip\";\nString outputPath = \"path/to/local/file.zip\";\n\nExecutorService executor = Executors.newFixedThreadPool(numThreads);\nfor (int i = 0; i < numThreads; i++) {\n    int start = i * chunkSize;\n    int end = (i == numThreads - 1) ? fileSize - 1 : (start + chunkSize - 1);\n    executor.execute(() -> downloadChunk(url, start, end, outputPath));\n}\nexecutor.shutdown();\n```\n\nPS：大家可以在本地简单测试一下。"
+          "answer": "可以采取分块下载的策略。首先，通过 HEAD 请求获取文件的总大小。然后根据文件大小和线程数，将文件进行切割。每个线程负责下载一个特定范围的数据。\n\n可以通过设置 HTTP 请求头的 Range 字段指定下载的字节区间。例如，`Range: bytes=0-1023` 表示下载文件的前 1024 字节。\n\n最后启动多线程下载。\n\n代码片段 1：获取文件大小\n\n```java\nURL url = new URL(\");\nHttpURLConnection connection = (HttpURLConnection) url.openConnection();\nconnection.setRequestMethod(\"HEAD\");\nint fileSize = connection.getContentLength(); // 获取文件大小\nconnection.disconnect();\n```\n\n代码片段 2：下载文件\n\n```java\npublic void downloadChunk(String url, int start, int end, String outputPath) {\n    try {\n        URL fileUrl = new URL(url);\n        HttpURLConnection connection = (HttpURLConnection) fileUrl.openConnection();\n        connection.setRequestProperty(\"Range\", \"bytes=\" + start + \"-\" + end);\n\n        InputStream inputStream = connection.getInputStream();\n        RandomAccessFile file = new RandomAccessFile(outputPath, \"rw\");\n        file.seek(start); // 定位到文件的相应位置\n\n        byte[] buffer = new byte[1024];\n        int bytesRead;\n        while ((bytesRead = inputStream.read(buffer)) != -1) {\n            file.write(buffer, 0, bytesRead);\n        }\n\n        file.close();\n        inputStream.close();\n        connection.disconnect();\n    } catch (IOException e) {\n        e.printStackTrace();\n    }\n}\n```\n\n代码片段 3：启动多线程下载\n\n```java\nint numThreads = 4;\nint fileSize = 100000000; // 假设文件大小为 100MB\nint chunkSize = fileSize / numThreads;\nString url = \"\nString outputPath = \"path/to/local/file.zip\";\n\nExecutorService executor = Executors.newFixedThreadPool(numThreads);\nfor (int i = 0; i < numThreads; i++) {\n    int start = i * chunkSize;\n    int end = (i == numThreads - 1) ? fileSize - 1 : (start + chunkSize - 1);\n    executor.execute(() -> downloadChunk(url, start, end, outputPath));\n}\nexecutor.shutdown();\n```\n\nPS：大家可以在本地简单测试一下。"
         },
         {
           "question": "如果只要下载数据的前十个字节呢？",
-          "answer": "只需要设置 Range 字段为 `Range: bytes=0-9` 即可。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为 OD 面经同学 1 一面面试原题：什么是 HTTP？\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的招商银行面经同学 6 招银网络科技面试原题：HTTP传送请求的一次流程\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTP是怎么样传输数据的？如果我从网上利用多线程来下载一个数据，那是要怎么下载呢？如果我只要下载数据的前面十个字节呢？"
+          "answer": "只需要设置 Range 字段为 `Range: bytes=0-9` 即可。"
         }
       ]
     },
@@ -150,7 +150,7 @@
         },
         {
           "question": "说下 HTTP 响应报文结构？",
-          "answer": "```http\nHTTP/1.0 200 OK\nContent-Type: text/plain\nContent-Length: 137582\nExpires: Thu, 05 Dec 1997 16:00:00 GMT\nLast-Modified: Wed, 5 August 1996 15:55:28 GMT\nServer: Apache 0.84\n<html>\n  <body>沉默王二很天真</body>\n</html>\n```\n\n①、状态行\n\n包括 HTTP 协议的版本、状态码（如 200、404）和状态消息（如 OK、NotFound）。例如：`HTTP/1.0 200 OK`。\n\n②、响应头部\n\n包含响应的附加信息，如服务器类型、内容类型、内容长度等。也是键值对，例如：\n\n- `Content-Type: text/plain`，表示响应的内容类型\n- `Content-Length: 137582`，表示响应的内容长度\n- `Expires: Thu, 05 Dec 1997 16:00:00 GMT`，表示资源的过期时间\n- `Last-Modified: Wed, 5 August 1996 15:55:28 GMT`，表示资源的最后修改时间\n- `Server: Apache 0.84`，表示服务器类型\n\n③、空行\n\n表示响应头部结束。\n\n④、消息正文（可选）\n\n响应的具体内容，如 HTML 页面。不是所有的响应都有消息正文，如 204 No Content 状态码的响应。\n\n> 1.  [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的比亚迪面经同学 3 Java 技术一面面试原题：说一下 HTTP 的结构和 HTTPS 的原理\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的 小公司面经合集好未来测开面经同学 3 测开一面面试原题：HTTP 请求消息和响应消息的格式\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTP常见的请求头部有些什么呢？【面试官应该是想引导我考虑到Range头，可惜没了解过捏】"
+          "answer": "```http\nHTTP/1.0 200 OK\nContent-Type: text/plain\nContent-Length: 137582\nExpires: Thu, 05 Dec 1997 16:00:00 GMT\nLast-Modified: Wed, 5 August 1996 15:55:28 GMT\nServer: Apache 0.84\n<html>\n  <body>沉默王二很天真</body>\n</html>\n```\n\n①、状态行\n\n包括 HTTP 协议的版本、状态码（如 200、404）和状态消息（如 OK、NotFound）。例如：`HTTP/1.0 200 OK`。\n\n②、响应头部\n\n包含响应的附加信息，如服务器类型、内容类型、内容长度等。也是键值对，例如：\n\n- `Content-Type: text/plain`，表示响应的内容类型\n- `Content-Length: 137582`，表示响应的内容长度\n- `Expires: Thu, 05 Dec 1997 16:00:00 GMT`，表示资源的过期时间\n- `Last-Modified: Wed, 5 August 1996 15:55:28 GMT`，表示资源的最后修改时间\n- `Server: Apache 0.84`，表示服务器类型\n\n③、空行\n\n表示响应头部结束。\n\n④、消息正文（可选）\n\n响应的具体内容，如 HTML 页面。不是所有的响应都有消息正文，如 204 No Content 状态码的响应。"
         }
       ]
     },
@@ -177,7 +177,7 @@
         },
         {
           "question": "说下 HTTP2.0",
-          "answer": "- **二进制协议**：HTTP 2.0 使用二进制而不是文本格式来传输数据，解析更加高效。\n- **多路复用**：一个 TCP 连接上可以同时进行多个 HTTP 请求/响应，解决了 HTTP 1.x 的队头阻塞问题。\n- **头部压缩**：HTTP 协议不带状态，所以每次请求都必须附上所有信息。HTTP 2.0 引入了头部压缩机制，可以使用 gzip 或 compress 压缩后再发送，减少了冗余头部信息的带宽消耗。\n- **服务端推送**：服务器可以主动向客户端推送资源，而不需要客户端明确请求。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 23 QQ 后台技术一面面试原题：HTTP 1 和 2 的区别\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：http2.0和http1.0区别"
+          "answer": "- **二进制协议**：HTTP 2.0 使用二进制而不是文本格式来传输数据，解析更加高效。\n- **多路复用**：一个 TCP 连接上可以同时进行多个 HTTP 请求/响应，解决了 HTTP 1.x 的队头阻塞问题。\n- **头部压缩**：HTTP 协议不带状态，所以每次请求都必须附上所有信息。HTTP 2.0 引入了头部压缩机制，可以使用 gzip 或 compress 压缩后再发送，减少了冗余头部信息的带宽消耗。\n- **服务端推送**：服务器可以主动向客户端推送资源，而不需要客户端明确请求。"
         }
       ]
     },
@@ -189,7 +189,7 @@
       "subQuestions": [
         {
           "question": "目前使用最广泛的是哪个HTTP版本？",
-          "answer": "应该是 HTTP/2，在 2022 年 1 月达到峰值，占所有网站的 46.9%。\n\n统计网站：[w3techs](https://w3techs.com/technologies/history_overview/site_element/all)\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为面经同学 8 技术二面面试原题：HTTP 2.0 和 3.0 的区别\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 1 技术二面面试原题：目前使用最广泛的是哪个HTTP版本？"
+          "answer": "应该是 HTTP/2，在 2022 年 1 月达到峰值，占所有网站的 46.9%。\n\n统计网站：w3techs"
         }
       ]
     },
@@ -205,7 +205,7 @@
         },
         {
           "question": "在什么时候会超时呢？",
-          "answer": "- HTTP 一般会有 httpd 守护进程，里面可以设置 **keep-alive timeout**，当 tcp 连接闲置超过这个时间就会关闭，也可以在 HTTP 的 header 里面设置超时时间\n- TCP 的 **keep-alive** 包含三个参数，支持在系统内核的 net.ipv4 里面设置；当 TCP 连接之后，闲置了 **tcp_keepalive_time**，则会发生侦测包，如果没有收到对方的 ACK，那么会每隔 tcp_keepalive_intvl 再发一次，直到发送了 **tcp_keepalive_probes**，就会丢弃该连接。\n\n```\n1. tcp_keepalive_intvl = 15\n2. tcp_keepalive_probes = 5\n3. tcp_keepalive_time = 1800\n```\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTP怎么保持长连接呢？"
+          "answer": "- HTTP 一般会有 httpd 守护进程，里面可以设置 **keep-alive timeout**，当 tcp 连接闲置超过这个时间就会关闭，也可以在 HTTP 的 header 里面设置超时时间\n- TCP 的 **keep-alive** 包含三个参数，支持在系统内核的 net.ipv4 里面设置；当 TCP 连接之后，闲置了 **tcp_keepalive_time**，则会发生侦测包，如果没有收到对方的 ACK，那么会每隔 tcp_keepalive_intvl 再发一次，直到发送了 **tcp_keepalive_probes**，就会丢弃该连接。\n\n```\n1. tcp_keepalive_intvl = 15\n2. tcp_keepalive_probes = 5\n3. tcp_keepalive_time = 1800\n```"
         }
       ]
     },
@@ -213,14 +213,14 @@
       "id": "network-018",
       "section": "HTTP",
       "question": "🌟说说 HTTP 与 HTTPS 有哪些区别？",
-      "answer": "HTTPS 是 HTTP 的增强版，在 HTTP 的基础上加入了 SSL/TLS 协议，确保数据在传输过程中是加密的。\n\nHTTP 的默认端⼝号是 80，URL 以`http://`开头；HTTPS 的默认端⼝号是 443，URL 以`https://`开头。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 13 Java 后端二面面试原题：http 和 https 的区别，https 是怎么建立连接，https 是对称还是非对称加密\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的 小公司面经合集好未来测开面经同学 3 测开一面面试原题：说说 HTTP和 HTTPS 的区别\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学19番茄小说一面面试原题：https与http的区别，加密的实现\n> 4. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的得物面经同学 9 面试题目原题：介绍一下http和https的区别？为什么https安全？\n> 5. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：http 和Https 有啥区别呢？https 安全在哪里\n\nmemo：2025 年 9 月 03 日修改至此，今天[有球友发私信说](https://javabetter.cn/zhishixingqiu/)拿到了京东的正式批 offer，并且业务看上去很核心，那真的要恭喜🎉啊，你付出多少就会有多少的收获，在没有开花结果之前，就是要坚持，鼓励自己。",
+      "answer": "HTTPS 是 HTTP 的增强版，在 HTTP 的基础上加入了 SSL/TLS 协议，确保数据在传输过程中是加密的。\n\nHTTP 的默认端⼝号是 80，URL 以`http://`开头；HTTPS 的默认端⼝号是 443，URL 以`https://`开头。",
       "subQuestions": []
     },
     {
       "id": "network-019",
       "section": "HTTP",
       "question": "为什么要用 HTTPS？",
-      "answer": "HTTP 是明文传输的，存在数据窃听、数据篡改和身份伪造等问题。而 HTTPS 通过引入 SSL/TLS，解决了这些问题。\n\nSSL/TLS 在加密过程中涉及到了两种类型的加密方法：\n\n- 非对称加密：服务器向客户端发送公钥，然后客户端用公钥加密自己的随机密钥，也就是会话密钥，发送给服务器，服务器用私钥解密，得到会话密钥。\n- 对称加密：双方用会话密钥加密通信内容。\n\n客户端会通过数字证书来验证服务器的身份，数字证书由 CA 签发，包含了服务器的公钥、证书的颁发机构、证书的有效期等。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的比亚迪面经同学 3 Java 技术一面面试原题：说一下 HTTP 的结构和 HTTPS 的原理\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的的腾讯面经同学 26 暑期实习微信支付面试原题：https的加密技术\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的美团面经同学 3 Java 后端技术一面面试原题：https相比http有什么区别 对称加密和非对称加密   ca证书验证\n> 4. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTPS是什么？他解决了HTTP什么问题？\n> 5. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的虾皮面经同学 13 一面面试原题：https使用过吗 怎么保证安全",
+      "answer": "HTTP 是明文传输的，存在数据窃听、数据篡改和身份伪造等问题。而 HTTPS 通过引入 SSL/TLS，解决了这些问题。\n\nSSL/TLS 在加密过程中涉及到了两种类型的加密方法：\n\n- 非对称加密：服务器向客户端发送公钥，然后客户端用公钥加密自己的随机密钥，也就是会话密钥，发送给服务器，服务器用私钥解密，得到会话密钥。\n- 对称加密：双方用会话密钥加密通信内容。\n\n客户端会通过数字证书来验证服务器的身份，数字证书由 CA 签发，包含了服务器的公钥、证书的颁发机构、证书的有效期等。",
       "subQuestions": []
     },
     {
@@ -243,7 +243,7 @@
         },
         {
           "question": "HTTPS 能抓包吗？",
-          "answer": "可以，HTTPS 可以抓包，但因为通信内容是加密的，需要解密后才能查看。\n\n其原理是通过一个中间人，伪造服务器证书，并取得客户端的信任，然后将客户端的请求转发给服务器，将服务器的响应转发给客户端，完成中间人攻击。\n\n常用的抓包工具有 Wireshark、Fiddler、Charles 等。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 13 Java 后端二面面试原题：http 和 https 的区别，https 是怎么建立连接，https 是对称还是非对称加密\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 13 Java 后端二面面试原题：http 有哪些方法，http 的 get 方法可以实现写操作吗，https 传递 url 安全吗，为什么数据在浏览器中，中间人攻击是什么\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 27 云后台技术一面面试原题：HTTPS怎么建立连接的？HTTPS怎么保证建立的信道是安全的？\n> 4. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的虾皮面经同学 13 一面面试原题：https能不能抓包\n\nmemo：2025 年 9 月 20 日修改至此，[今天有球友发喜报](https://javabetter.cn/zhishixingqiu/)说拿到了美的的 offer，虽然不是大厂，但他自己感觉很开心，并且特意感谢了我对他的鼓励。有了保底也可以无所畏惧的继续向前冲了。"
+          "answer": "可以，HTTPS 可以抓包，但因为通信内容是加密的，需要解密后才能查看。\n\n其原理是通过一个中间人，伪造服务器证书，并取得客户端的信任，然后将客户端的请求转发给服务器，将服务器的响应转发给客户端，完成中间人攻击。\n\n常用的抓包工具有 Wireshark、Fiddler、Charles 等。"
         }
       ]
     },
@@ -251,11 +251,11 @@
       "id": "network-021",
       "section": "HTTP",
       "question": "客户端怎么去校验证书的合法性？",
-      "answer": "推荐阅读：[HTTPS 握手过程中，客户端如何验证证书的合法性](https://github.com/Advanced-Frontend/Daily-Interview-Question/issues/74)\n\n首先，所有的证书都是由 CA 机构签发的，CA 机构是一个受信任的第三方机构，它会对证书的申请者进行身份验证，然后签发证书。\n\nCA 就像是网络世界的公安局，具有极高的可信度。\n\nCA 签发证书的过程是非常严格的：\n\n- 首先，CA 会把持有者的公钥、⽤途、颁发者、有效时间等信息打成⼀个包，然后对这些信息进⾏ Hash 计算，得到⼀个 Hash 值；\n- 然后 CA 会使⽤⾃⼰的私钥将该 Hash 值加密，⽣成 Certificate Signature；\n- 最后将 Certificate Signature 添加在⽂件证书上，形成数字证书。\n\n客户端（通常是浏览器，通常会集成 CA 的公钥信息）在校验证书的合法性时，主要通过以下步骤来校验证书的合法性。\n\n- 浏览器会读取证书的所有者、有效期、颁发者等信息，先校验网站域名是否一致，然后校验证书的有效期是否过期；\n- 浏览器开始查找内置的 CA，与服务器返回证书中的颁发者进行对比，确认是否为合法机构；\n- 如果是，从内部植入的 CA 公钥解密 Certificate 的 Signature 内容，得到⼀个 Hash 值 H2；\n- 使⽤同样的 Hash 算法获取证书的 Hash 值 H1，⽐较 H1 和 H2，如果值相同，则为可信赖的证书，否则告警。\n\n假如在 HTTPS 的通信过程中，中间人篡改了证书，但由于他没有 CA 机构的私钥，所以无法生成正确的 Signature，因此就无法通过校验。",
+      "answer": "首先，所有的证书都是由 CA 机构签发的，CA 机构是一个受信任的第三方机构，它会对证书的申请者进行身份验证，然后签发证书。\n\nCA 就像是网络世界的公安局，具有极高的可信度。\n\nCA 签发证书的过程是非常严格的：\n\n- 首先，CA 会把持有者的公钥、⽤途、颁发者、有效时间等信息打成⼀个包，然后对这些信息进⾏ Hash 计算，得到⼀个 Hash 值；\n- 然后 CA 会使⽤⾃⼰的私钥将该 Hash 值加密，⽣成 Certificate Signature；\n- 最后将 Certificate Signature 添加在⽂件证书上，形成数字证书。\n\n客户端（通常是浏览器，通常会集成 CA 的公钥信息）在校验证书的合法性时，主要通过以下步骤来校验证书的合法性。\n\n- 浏览器会读取证书的所有者、有效期、颁发者等信息，先校验网站域名是否一致，然后校验证书的有效期是否过期；\n- 浏览器开始查找内置的 CA，与服务器返回证书中的颁发者进行对比，确认是否为合法机构；\n- 如果是，从内部植入的 CA 公钥解密 Certificate 的 Signature 内容，得到⼀个 Hash 值 H2；\n- 使⽤同样的 Hash 算法获取证书的 Hash 值 H1，⽐较 H1 和 H2，如果值相同，则为可信赖的证书，否则告警。\n\n假如在 HTTPS 的通信过程中，中间人篡改了证书，但由于他没有 CA 机构的私钥，所以无法生成正确的 Signature，因此就无法通过校验。",
       "subQuestions": [
         {
           "question": "如果服务端发送给客户端的加密算法是客户端没有的，这种情况会怎样？",
-          "answer": "如果客户端不支持服务器建议的任何加密算法，那么安全连接将建立失败。\n\n当客户端向服务器发起一个 HTTPS 请求时，它会发送一个 ClientHello 消息。\n\n这个消息包含了客户端支持的加密算法列表（称为密码套件），以及其他一些参数。\n\n服务器收到 ClientHello 后，会从客户端提供的密码套件中选择一个它也支持的密码套件，并在 ServerHello 消息中返回给客户端。\n\n如果服务器无法找到一个双方都支持的密码套件，那么它会发送一个警告消息，表示无法协商出一个共同的加密算法，随后连接将被终止。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的得物面经同学 1 面试原题：HTTPS，中间人伪造证书怎么办，伪造证书机构\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 34 Java 后端一面面试原题：客户端怎么检验ca证书的合法性"
+          "answer": "如果客户端不支持服务器建议的任何加密算法，那么安全连接将建立失败。\n\n当客户端向服务器发起一个 HTTPS 请求时，它会发送一个 ClientHello 消息。\n\n这个消息包含了客户端支持的加密算法列表（称为密码套件），以及其他一些参数。\n\n服务器收到 ClientHello 后，会从客户端提供的密码套件中选择一个它也支持的密码套件，并在 ServerHello 消息中返回给客户端。\n\n如果服务器无法找到一个双方都支持的密码套件，那么它会发送一个警告消息，表示无法协商出一个共同的加密算法，随后连接将被终止。"
         }
       ]
     },
@@ -267,7 +267,7 @@
       "subQuestions": [
         {
           "question": "那有什么办法记录状态呢？",
-          "answer": "1.\tCookies：服务器通过 Set-Cookie 响应头将状态信息存储在客户端，客户端在后续请求中发送该 Cookie 以维持状态。\n2.\tSession：服务器生成一个唯一的会话 ID，存储在 Cookie 中，并在服务器端维护与该会话 ID 关联的状态信息。\n3.\tToken：使用 JWT（JSON Web Token）等机制在客户端存储状态信息，客户端在每次请求中发送该 Token。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 8 Java 后端实习一面面试原题：http为什么是无状态的"
+          "answer": "1.\tCookies：服务器通过 Set-Cookie 响应头将状态信息存储在客户端，客户端在后续请求中发送该 Cookie 以维持状态。\n2.\tSession：服务器生成一个唯一的会话 ID，存储在 Cookie 中，并在服务器端维护与该会话 ID 关联的状态信息。\n3.\tToken：使用 JWT（JSON Web Token）等机制在客户端存储状态信息，客户端在每次请求中发送该 Token。"
         }
       ]
     },
@@ -275,7 +275,7 @@
       "id": "network-023",
       "section": "HTTP",
       "question": "说说 Session 和 Cookie 有什么联系和区别?",
-      "answer": "先来看看什么是 Session 和 Cookie ：\n\n- Cookie 是保存在客户端的一小块文本串的数据。客户端向服务器发起请求时，服务端会向客户端发送一个 Cookie，客户端就把 Cookie 保存起来。在客户端下次向同一服务器再发起请求时，Cookie 被携带发送到服务器。服务端可以根据这个 Cookie 判断用户的身份和状态。\n- Session 指的就是服务器和客户端一次会话的过程。它是另一种记录客户状态的机制。不同的是 cookie 保存在客户端浏览器中，而 session 保存在服务器上。客户端浏览器访问服务器的时候，服务器把客户端信息以某种形式记录在服务器上，这就是 session。客户端浏览器再次访问时只需要从该 session 中查找用户的状态。\n\n> Session 和 Cookie 到底有什么不同呢？\n\n- 存储位置不一样，Cookie 保存在客户端，Session 保存在服务器端。\n- 存储数据类型不一样，Cookie 只能保存 ASCII，Session 可以存任意数据类型，一般情况下我们可以在 Session 中保持一些常用变量信息，比如说 UserId 等。\n- 有效期不同，Cookie 可设置为长时间保持，比如我们经常使用的默认登录功能，Session 一般有效时间较短，客户端关闭或者 Session 超时都会失效。\n- 隐私策略不同，Cookie 存储在客户端，比较容易遭到不法获取，早期有人将用户的登录名和密码存储在 Cookie 中导致信息被窃取；Session 存储在服务端，安全性相对 Cookie 要好一些。\n- 存储大小不同， 单个 Cookie 保存的数据不能超过 4K，Session 可存储数据远高于 Cookie。\n\n> Session 和 Cookie 有什么关联呢？\n\n可以使用 Cookie 记录 Session 的标识。\n\n- 用户第一次请求服务器时，服务器根据用户提交的信息，创建对应的 Session，请求返回时将此 Session 的唯一标识信息 SessionID 返回给浏览器，浏览器接收到服务器返回的 SessionID 信息后，会将此信息存入 Cookie 中，同时 Cookie 记录此 SessionID 是属于哪个域名。\n- 当用户第二次访问服务器时，请求会自动判断此域名下是否存在 Cookie 信息，如果存在，则自动将 Cookie 信息也发送给服务端，服务端会从 Cookie 中获取 SessionID，再根据 SessionID 查找对应的 Session 信息，如果没有找到，说明用户没有登录或者登录失效，如果找到 Session 证明用户已经登录可执行后面操作。\n\n> **分布式环境下 Session 怎么处理呢？**\n\n分布式环境下，客户端请求经过负载均衡，可能会分配到不同的服务器上，假如一个用户的请求两次没有落到同一台服务器上，那么在新的服务器上就没有记录用户状态的 Session。\n\n这时候怎么办呢？\n\n可以使用 Redis 等分布式缓存来存储 Session，在多台服务器之间共享。\n\n> **客户端无法使用 Cookie 怎么办？**\n\n有可能客户端无法使用 Cookie，比如浏览器禁用 Cookie，或者客户端是安卓、IOS 等等。\n\n这时候怎么办？SessionID 怎么存？怎么传给服务端呢？\n\n首先是 SessionID 的存储，可以使用客户端的本地存储，比如浏览器的 sessionStorage。\n\n接下来怎么传呢？\n\n- 拼接到 URL 里：直接把 SessionID 作为 URL 的请求参数\n- 放到请求头里：把 SessionID 放到请求的 Header 里，比较常用。\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": "先来看看什么是 Session 和 Cookie ：\n\n- Cookie 是保存在客户端的一小块文本串的数据。客户端向服务器发起请求时，服务端会向客户端发送一个 Cookie，客户端就把 Cookie 保存起来。在客户端下次向同一服务器再发起请求时，Cookie 被携带发送到服务器。服务端可以根据这个 Cookie 判断用户的身份和状态。\n- Session 指的就是服务器和客户端一次会话的过程。它是另一种记录客户状态的机制。不同的是 cookie 保存在客户端浏览器中，而 session 保存在服务器上。客户端浏览器访问服务器的时候，服务器把客户端信息以某种形式记录在服务器上，这就是 session。客户端浏览器再次访问时只需要从该 session 中查找用户的状态。\n\n> Session 和 Cookie 到底有什么不同呢？\n\n- 存储位置不一样，Cookie 保存在客户端，Session 保存在服务器端。\n- 存储数据类型不一样，Cookie 只能保存 ASCII，Session 可以存任意数据类型，一般情况下我们可以在 Session 中保持一些常用变量信息，比如说 UserId 等。\n- 有效期不同，Cookie 可设置为长时间保持，比如我们经常使用的默认登录功能，Session 一般有效时间较短，客户端关闭或者 Session 超时都会失效。\n- 隐私策略不同，Cookie 存储在客户端，比较容易遭到不法获取，早期有人将用户的登录名和密码存储在 Cookie 中导致信息被窃取；Session 存储在服务端，安全性相对 Cookie 要好一些。\n- 存储大小不同， 单个 Cookie 保存的数据不能超过 4K，Session 可存储数据远高于 Cookie。\n\n> Session 和 Cookie 有什么关联呢？\n\n可以使用 Cookie 记录 Session 的标识。\n\n- 用户第一次请求服务器时，服务器根据用户提交的信息，创建对应的 Session，请求返回时将此 Session 的唯一标识信息 SessionID 返回给浏览器，浏览器接收到服务器返回的 SessionID 信息后，会将此信息存入 Cookie 中，同时 Cookie 记录此 SessionID 是属于哪个域名。\n- 当用户第二次访问服务器时，请求会自动判断此域名下是否存在 Cookie 信息，如果存在，则自动将 Cookie 信息也发送给服务端，服务端会从 Cookie 中获取 SessionID，再根据 SessionID 查找对应的 Session 信息，如果没有找到，说明用户没有登录或者登录失效，如果找到 Session 证明用户已经登录可执行后面操作。\n\n> **分布式环境下 Session 怎么处理呢？**\n\n分布式环境下，客户端请求经过负载均衡，可能会分配到不同的服务器上，假如一个用户的请求两次没有落到同一台服务器上，那么在新的服务器上就没有记录用户状态的 Session。\n\n这时候怎么办呢？\n\n可以使用 Redis 等分布式缓存来存储 Session，在多台服务器之间共享。\n\n> **客户端无法使用 Cookie 怎么办？**\n\n有可能客户端无法使用 Cookie，比如浏览器禁用 Cookie，或者客户端是安卓、IOS 等等。\n\n这时候怎么办？SessionID 怎么存？怎么传给服务端呢？\n\n首先是 SessionID 的存储，可以使用客户端的本地存储，比如浏览器的 sessionStorage。\n\n接下来怎么传呢？\n\n- 拼接到 URL 里：直接把 SessionID 作为 URL 的请求参数\n- 放到请求头里：把 SessionID 放到请求的 Header 里，比较常用。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -290,7 +290,7 @@
         },
         {
           "question": "说说 SYN 的概念？",
-          "answer": "SYN 是 TCP 协议中用来建立连接的一个标志位，全称为 Synchronize Sequence Numbers，也就是同步序列编号。\n\nSYN 不仅确保了序列号的同步，使得后续的数据能够有序传输，还能防止旧的报文段被误认为是新连接。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 9 飞书后端技术一面面试原题：TCP 为什么要三次握手\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的TP联洲同学 5 Java 后端一面的原题：Tcp三次握手，Syn的概念"
+          "answer": "SYN 是 TCP 协议中用来建立连接的一个标志位，全称为 Synchronize Sequence Numbers，也就是同步序列编号。\n\nSYN 不仅确保了序列号的同步，使得后续的数据能够有序传输，还能防止旧的报文段被误认为是新连接。"
         }
       ]
     },
@@ -314,7 +314,7 @@
         },
         {
           "question": "如果让你重新设计，怎么设计？",
-          "answer": "如果重新设计 TCP 的连接建立过程，可以考虑引入 SYN cookies，这种技术通过在 SYN-ACK 响应中编码连接信息，从而在不占用大量资源的情况下验证客户端。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 9 飞书后端技术一面面试原题：TCP 为什么要三次握手\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的美团同学 2 优选物流调度技术 2 面面试原题：为什么三次握手，有什么缺点，洪泛攻击，半连接服务拒绝，让你重新设计，怎么设计"
+          "answer": "如果重新设计 TCP 的连接建立过程，可以考虑引入 SYN cookies，这种技术通过在 SYN-ACK 响应中编码连接信息，从而在不占用大量资源的情况下验证客户端。"
         }
       ]
     },
@@ -355,7 +355,7 @@
         },
         {
           "question": "那有什么应对方案呢？",
-          "answer": "主要有 **syn cookie** 和 **SYN Proxy 防火墙**等。\n\n- **syn cookie**：在收到 SYN 包后，服务器根据一定的方法，以数据包的源地址、端口等信息为参数计算出一个 cookie 值作为自己的 SYNACK 包的序列号，回复 SYN+ACK 后，服务器并不立即分配资源进行处理，等收到发送方的 ACK 包后，重新根据数据包的源地址、端口计算该包中的确认序列号是否正确，如果正确则建立连接，否则丢弃该包。\n- **SYN Proxy 防火墙**：服务器防火墙会对收到的每一个 SYN 报文进行代理和回应，并保持半连接。等发送方将 ACK 包返回后，再重新构造 SYN 包发到服务器，建立真正的 TCP 连接。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：tcp半连接是什么样一个状态？"
+          "answer": "主要有 **syn cookie** 和 **SYN Proxy 防火墙**等。\n\n- **syn cookie**：在收到 SYN 包后，服务器根据一定的方法，以数据包的源地址、端口等信息为参数计算出一个 cookie 值作为自己的 SYNACK 包的序列号，回复 SYN+ACK 后，服务器并不立即分配资源进行处理，等收到发送方的 ACK 包后，重新根据数据包的源地址、端口计算该包中的确认序列号是否正确，如果正确则建立连接，否则丢弃该包。\n- **SYN Proxy 防火墙**：服务器防火墙会对收到的每一个 SYN 报文进行代理和回应，并保持半连接。等发送方将 ACK 包返回后，再重新构造 SYN 包发到服务器，建立真正的 TCP 连接。"
         }
       ]
     },
@@ -363,14 +363,14 @@
       "id": "network-030",
       "section": "TCP",
       "question": "🌟说说 TCP 四次挥手的过程？",
-      "answer": "TCP 连接的断开过程被形象地概括为四次挥手。\n\n**第一次挥手**：客户端向服务器发送一个 FIN 结束报文，表示客户端没有数据要发送了，但仍然可以接收数据。客户端进入 FIN-WAIT-1 状态。\n\n**第二次挥手**：服务器接收到 FIN 报文后，向客户端发送一个 ACK 报文，确认已接收到客户端的 FIN 请求。服务器进入 CLOSE-WAIT 状态，客户端进入 FIN-WAIT-2 状态。\n\n**第三次挥手**：服务器向客户端发送一个 FIN 报文，表示服务器也没有数据要发送了。服务器进入 LAST-ACK 状态。\n\n**第四次挥手**：客户端接收到 FIN 报文后，向服务器发送一个 ACK 报文，确认已接收到服务器的 FIN 请求。客户端进入 TIME-WAIT 状态，等待一段时间以确保服务器接收到 ACK 报文。服务器接收到 ACK 报文后进入 CLOSED 状态。客户端在等待一段时间后也进入 CLOSED 状态。\n\n大白话说四次挥手：\n\n假如单身狗博主有一个女朋友—由于博主上班九九六，下班肝博客，导致没有时间陪女朋友，女朋友忍无可忍。\n\n- 女朋友：狗男人，最近你都不理我，你是不是不爱我了？你是不是外面有别的狗子了？我要和你分手？\n- 沙雕博主一愣，怒火攻心：分手就分手，不陪你闹了，等我把东西收拾收拾。\n\n沙雕博主小心翼翼地装起了自己的青轴机械键盘。\n\n- 哼，蠢女人，我已经收拾完了，我先滚为敬，再见！\n- 女朋友：滚，滚的远远的，越远越好，我一辈子都不想再见到你。\n\n挥手的故事总充满了悲伤和遗憾！\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯同学 25 后端开发实习一面面试原题：TCP和UDP，TCP连接和断开过程\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学19番茄小说一面面试原题：TCP断开连接过程",
+      "answer": "TCP 连接的断开过程被形象地概括为四次挥手。\n\n**第一次挥手**：客户端向服务器发送一个 FIN 结束报文，表示客户端没有数据要发送了，但仍然可以接收数据。客户端进入 FIN-WAIT-1 状态。\n\n**第二次挥手**：服务器接收到 FIN 报文后，向客户端发送一个 ACK 报文，确认已接收到客户端的 FIN 请求。服务器进入 CLOSE-WAIT 状态，客户端进入 FIN-WAIT-2 状态。\n\n**第三次挥手**：服务器向客户端发送一个 FIN 报文，表示服务器也没有数据要发送了。服务器进入 LAST-ACK 状态。\n\n**第四次挥手**：客户端接收到 FIN 报文后，向服务器发送一个 ACK 报文，确认已接收到服务器的 FIN 请求。客户端进入 TIME-WAIT 状态，等待一段时间以确保服务器接收到 ACK 报文。服务器接收到 ACK 报文后进入 CLOSED 状态。客户端在等待一段时间后也进入 CLOSED 状态。\n\n大白话说四次挥手：\n\n假如单身狗博主有一个女朋友—由于博主上班九九六，下班肝博客，导致没有时间陪女朋友，女朋友忍无可忍。\n\n- 女朋友：狗男人，最近你都不理我，你是不是不爱我了？你是不是外面有别的狗子了？我要和你分手？\n- 沙雕博主一愣，怒火攻心：分手就分手，不陪你闹了，等我把东西收拾收拾。\n\n沙雕博主小心翼翼地装起了自己的青轴机械键盘。\n\n- 哼，蠢女人，我已经收拾完了，我先滚为敬，再见！\n- 女朋友：滚，滚的远远的，越远越好，我一辈子都不想再见到你。\n\n挥手的故事总充满了悲伤和遗憾！",
       "subQuestions": []
     },
     {
       "id": "network-031",
       "section": "TCP",
       "question": "🌟TCP 挥手为什么需要四次呢？",
-      "answer": "因为 TCP 是全双工通信协议，数据的发送和接收需要两次一来一回，也就是四次，来确保双方都能正确关闭连接。\n\n1. 第一次挥手：客户端表示数据发送完成了，准备关闭，你确认一下。\n2. 第二次挥手：服务端回话说 ok，我马上处理完数据，稍等。\n3. 第三次挥手：服务端表示处理完了，可以关闭了。\n4. 第四次挥手：客户端说好，进入 TIME_WAIT 状态，确保服务端关闭连接后，自己再关闭连接。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：tcp 的挥手为什么是四次，而不是三次呢？\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学34一面面试原题：tcp握手为什么是3次，挥手为什么是4次 \n\nmemo：2025 年 9 月 04 日修改至此，今天[有球友在星球里提问说](https://javabetter.cn/zhishixingqiu/)拿到了科大讯飞和长鑫存储的 offer，长鑫直接给开奖了，真的速度。",
+      "answer": "因为 TCP 是全双工通信协议，数据的发送和接收需要两次一来一回，也就是四次，来确保双方都能正确关闭连接。\n\n1. 第一次挥手：客户端表示数据发送完成了，准备关闭，你确认一下。\n2. 第二次挥手：服务端回话说 ok，我马上处理完数据，稍等。\n3. 第三次挥手：服务端表示处理完了，可以关闭了。\n4. 第四次挥手：客户端说好，进入 TIME_WAIT 状态，确保服务端关闭连接后，自己再关闭连接。",
       "subQuestions": []
     },
     {
@@ -399,7 +399,7 @@
         },
         {
           "question": "TIME-WAIT 有什么意义？",
-          "answer": "TIME-WAIT 发生在第四次挥手，当客户端在发送 ACK 确认对方的 FIN 报文后，会进入 TIME_WAIT 状态。\n\n它存在的意义主要有两个：\n\n- 在 TIME_WAIT 状态中，客户端可以重新发送 ACK 确保对方正常关闭连接。\n- 在 TIME_WAIT 持续的 2MSL 时间后，确保旧数据包完全消失，避免它们干扰未来建立的新连接。\n\n>补充：MSL（Maximum Segment Lifetime）：TCP 报文段在网络中的最大存活时间，通常为 30 秒到 2 分钟\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学19番茄小说一面面试原题：TIME_WAIT\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的腾讯面经同学 29 Java 后端一面原题：讲下TCP的TIME_WAIT"
+          "answer": "TIME-WAIT 发生在第四次挥手，当客户端在发送 ACK 确认对方的 FIN 报文后，会进入 TIME_WAIT 状态。\n\n它存在的意义主要有两个：\n\n- 在 TIME_WAIT 状态中，客户端可以重新发送 ACK 确保对方正常关闭连接。\n- 在 TIME_WAIT 持续的 2MSL 时间后，确保旧数据包完全消失，避免它们干扰未来建立的新连接。\n\n>补充：MSL（Maximum Segment Lifetime）：TCP 报文段在网络中的最大存活时间，通常为 30 秒到 2 分钟"
         }
       ]
     },
@@ -414,14 +414,14 @@
       "id": "network-036",
       "section": "TCP",
       "question": "说说 TCP 报文头部的格式？",
-      "answer": "一个 TCP 报文段主要由报文段头部（Header）和数据两部分组成。头部包含了确保数据可靠传输所需的各种控制信息，比如说序列号、确认号、窗口大小等。\n\n- **源端口号**（Source Port）：16 位（2 个字节），用于标识发送端的应用程序。\n- **目标端口号**（Destination Port）：也是 16 位，用于标识接收端的应用程序。\n- **序列号**（Sequence Number）：32 位，用于标识从 TCP 发送者发送的数据字节流中的第一个字节的顺序号。确保数据按顺序接收。\n- **确认号**（Acknowledgment Number）：32 位，如果 ACK 标志被设置，则该字段包含发送确认的序列号，即接收 TCP 希望收到的下一个序列号。\n- **数据偏移**（Data Offset）：4 位，表示 TCP 报文头部的长度，用于指示数据开始的位置。\n- **保留**（Reserved）：6 位，为将来使用预留，目前必须置为 0。\n- **控制位**（Flags）：共 6 位，包括 URG（紧急指针字段是否有效）、ACK（确认字段是否有效）、PSH（提示接收端应该尽快将这个报文段交给应用层）、RST（重置连接）、SYN（同步序号，用于建立连接）、FIN（结束发送数据）。\n- **窗口大小**（Window）：16 位，用于流量控制，表示接收端还能接收的数据的字节数（基于接收缓冲区的大小）。\n- **校验和**（Checksum）：16 位，覆盖整个 TCP 报文段（包括 TCP 头部、数据和一个伪头部）的校验和，用于检测数据在传输过程中的任何变化。\n- **紧急指针**（Urgent Pointer）：16 位，只有当 URG 控制位被设置时才有效，指出在报文段中有紧急数据的位置。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 9 飞书后端技术一面面试原题：TCP 报文的结构",
+      "answer": "一个 TCP 报文段主要由报文段头部（Header）和数据两部分组成。头部包含了确保数据可靠传输所需的各种控制信息，比如说序列号、确认号、窗口大小等。\n\n- **源端口号**（Source Port）：16 位（2 个字节），用于标识发送端的应用程序。\n- **目标端口号**（Destination Port）：也是 16 位，用于标识接收端的应用程序。\n- **序列号**（Sequence Number）：32 位，用于标识从 TCP 发送者发送的数据字节流中的第一个字节的顺序号。确保数据按顺序接收。\n- **确认号**（Acknowledgment Number）：32 位，如果 ACK 标志被设置，则该字段包含发送确认的序列号，即接收 TCP 希望收到的下一个序列号。\n- **数据偏移**（Data Offset）：4 位，表示 TCP 报文头部的长度，用于指示数据开始的位置。\n- **保留**（Reserved）：6 位，为将来使用预留，目前必须置为 0。\n- **控制位**（Flags）：共 6 位，包括 URG（紧急指针字段是否有效）、ACK（确认字段是否有效）、PSH（提示接收端应该尽快将这个报文段交给应用层）、RST（重置连接）、SYN（同步序号，用于建立连接）、FIN（结束发送数据）。\n- **窗口大小**（Window）：16 位，用于流量控制，表示接收端还能接收的数据的字节数（基于接收缓冲区的大小）。\n- **校验和**（Checksum）：16 位，覆盖整个 TCP 报文段（包括 TCP 头部、数据和一个伪头部）的校验和，用于检测数据在传输过程中的任何变化。\n- **紧急指针**（Urgent Pointer）：16 位，只有当 URG 控制位被设置时才有效，指出在报文段中有紧急数据的位置。",
       "subQuestions": []
     },
     {
       "id": "network-037",
       "section": "TCP",
       "question": "TCP 为什么可靠？",
-      "answer": "TCP 首先通过三次握手和四次挥手来保证连接的可靠性，然后通过校验和、序列号、确认应答、超时重传、滑动窗口等机制来保证数据的可靠传输。\n\n推荐阅读：[TCP 校验和计算方法](https://www.noction.com/blog/tcp-header)\n\n①、**校验和**：TCP 报文段包括一个校验和字段，用于检测报文段在传输过程中的变化。如果接收方检测到校验和错误，就会丢弃这个报文段。\n\n②、**序列号/确认机制**：TCP 将数据分成多个小段，每段数据都有唯一的序列号，以确保数据包的顺序传输和完整性。同时，发送方如果没有收到接收方的确认应答，会重传数据。\n\n③、**流量控制**：接收方会发送窗口大小告诉发送方它的接收能力。发送方会根据窗口大小调整发送速度，避免网络拥塞。\n\n④、**超时重传**：如果发送方发送的数据包超过了最大生存时间，接收方还没有收到，发送方会重传数据包以保证丢失数据重新传输。\n\n⑤、**拥塞控制**：TCP 会采用慢启动的策略，一开始发的少，然后逐步增加，当检测到网络拥塞时，会降低发送速率。在网络拥塞缓解后，传输速率也会自动恢复。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的虾皮面经同学 13 一面面试原题：tcp为什么是可靠的\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的同学 30 腾讯音乐面试原题：那个Tcp 是如何保证这个安全传输的呢？",
+      "answer": "TCP 首先通过三次握手和四次挥手来保证连接的可靠性，然后通过校验和、序列号、确认应答、超时重传、滑动窗口等机制来保证数据的可靠传输。\n\n①、**校验和**：TCP 报文段包括一个校验和字段，用于检测报文段在传输过程中的变化。如果接收方检测到校验和错误，就会丢弃这个报文段。\n\n②、**序列号/确认机制**：TCP 将数据分成多个小段，每段数据都有唯一的序列号，以确保数据包的顺序传输和完整性。同时，发送方如果没有收到接收方的确认应答，会重传数据。\n\n③、**流量控制**：接收方会发送窗口大小告诉发送方它的接收能力。发送方会根据窗口大小调整发送速度，避免网络拥塞。\n\n④、**超时重传**：如果发送方发送的数据包超过了最大生存时间，接收方还没有收到，发送方会重传数据包以保证丢失数据重新传输。\n\n⑤、**拥塞控制**：TCP 会采用慢启动的策略，一开始发的少，然后逐步增加，当检测到网络拥塞时，会降低发送速率。在网络拥塞缓解后，传输速率也会自动恢复。",
       "subQuestions": []
     },
     {
@@ -461,7 +461,7 @@
         },
         {
           "question": "拥塞控制有哪些常用算法？",
-          "answer": "拥塞控制主要有这几种常用算法：\n\n- 慢启动\n- 拥塞避免\n- 拥塞发生\n- 快速恢复\n\n①、慢启动算法\n\n慢启动算法，慢慢启动。\n\n它表示 TCP 建立连接完成后，一开始不要发送大量的数据，而是先探测一下网络的拥塞程度。由小到大逐渐增加拥塞窗口的大小，如果没有出现丢包，**每收到一个 ACK，就将拥塞窗口 cwnd 大小就加 1（单位是 MSS）**。**每轮次**发送窗口增加一倍，呈指数增长，如果出现丢包，拥塞窗口就减半，进入拥塞避免阶段。\n\n举个例子：\n\n- 连接建⽴完成后，⼀开始初始化 cwnd = 1 ，表示可以传⼀个 MSS ⼤⼩的数据。\n- 当收到⼀个 ACK 确认应答后，cwnd 增加 1，于是⼀次能够发送 2 个\n- 当收到 2 个的 ACK 确认应答后， cwnd 增加 2，于是就可以⽐之前多发 2 个，所以这⼀次能够发送 4 个\n- 当这 4 个的 ACK 确认到来的时候，每个确认 cwnd 增加 1， 4 个确认 cwnd 增加 4，于是就可以⽐之前多发 4 个，所以这⼀次能够发送 8 个。\n\n发包的个数是指数性的增⻓。\n\n为了防止 cwnd 增长过大引起网络拥塞，还需设置一个**慢启动阀值 ssthresh**（slow start threshold）状态变量。当`cwnd`到达该阀值后，就好像水管被关小了水龙头一样，减少拥塞状态。即当 **cwnd >ssthresh** 时，进入了**拥塞避免**算法。\n\n②、拥塞避免算法\n\n一般来说，慢启动阀值 ssthresh 是 65535 字节，`cwnd`到达**慢启动阀值**后\n\n- 每收到一个 ACK 时，cwnd = cwnd + 1/cwnd\n- 当每过一个 RTT 时，cwnd = cwnd + 1\n\n显然这是一个线性上升的算法，避免过快导致网络拥塞问题。\n\n接着上面慢启动的例子，假定 ssthresh 为 8 ：：\n\n- 当 8 个 ACK 应答确认到来时，每个确认增加 1/8，8 个 ACK 确认 cwnd ⼀共增加 1，于是这⼀次能够发送 9 个 MSS ⼤⼩的数据，变成了线性增⻓。\n\n③、拥塞发生\n\n当网络拥塞发生**丢包**时，会有两种情况：\n\n- RTO 超时重传\n- 快速重传\n\n如果是发生了 **RTO 超时重传**，就会使用拥塞发生算法\n\n- 慢启动阀值 sshthresh = cwnd /2\n- cwnd 重置为 1\n- 进入新的慢启动过程\n\n这种方式就像是飙车的时候急刹车，还飞速倒车，这。。。\n\n其实还有更好的处理方式，就是**快速重传**。发送方收到 3 个连续重复的 ACK 时，就会快速地重传，不必等待 **RTO 超时**再重传。\n\n发⽣快速重传的拥塞发⽣算法：\n\n- 拥塞窗口大小 cwnd = cwnd/2\n- 慢启动阀值 ssthresh = cwnd\n- 进入快速恢复算法\n\n④、快速恢复\n\n快速重传和快速恢复算法一般同时使用。快速恢复算法认为，还有 3 个重复 ACK 收到，说明网络也没那么糟糕，所以没有必要像 RTO 超时那么强烈。\n\n正如前面所说，进入快速恢复之前，cwnd 和 sshthresh 已被更新：\n\n- cwnd = cwnd /2\n- sshthresh = cwnd\n\n然后，进⼊快速恢复算法如下：\n\n- cwnd = sshthresh + 3\n- 重传重复的那几个 ACK（即丢失的那几个数据包）\n- 如果再收到重复的 ACK，那么 cwnd = cwnd +1\n- 如果收到新数据的 ACK 后, cwnd = sshthresh。因为收到新数据的 ACK，表明恢复过程已经结束，可以再次进入了拥塞避免的算法了。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的京东面经同学 5 Java 后端技术一面面试原题：tcp拥塞控制"
+          "answer": "拥塞控制主要有这几种常用算法：\n\n- 慢启动\n- 拥塞避免\n- 拥塞发生\n- 快速恢复\n\n①、慢启动算法\n\n慢启动算法，慢慢启动。\n\n它表示 TCP 建立连接完成后，一开始不要发送大量的数据，而是先探测一下网络的拥塞程度。由小到大逐渐增加拥塞窗口的大小，如果没有出现丢包，**每收到一个 ACK，就将拥塞窗口 cwnd 大小就加 1（单位是 MSS）**。**每轮次**发送窗口增加一倍，呈指数增长，如果出现丢包，拥塞窗口就减半，进入拥塞避免阶段。\n\n举个例子：\n\n- 连接建⽴完成后，⼀开始初始化 cwnd = 1 ，表示可以传⼀个 MSS ⼤⼩的数据。\n- 当收到⼀个 ACK 确认应答后，cwnd 增加 1，于是⼀次能够发送 2 个\n- 当收到 2 个的 ACK 确认应答后， cwnd 增加 2，于是就可以⽐之前多发 2 个，所以这⼀次能够发送 4 个\n- 当这 4 个的 ACK 确认到来的时候，每个确认 cwnd 增加 1， 4 个确认 cwnd 增加 4，于是就可以⽐之前多发 4 个，所以这⼀次能够发送 8 个。\n\n发包的个数是指数性的增⻓。\n\n为了防止 cwnd 增长过大引起网络拥塞，还需设置一个**慢启动阀值 ssthresh**（slow start threshold）状态变量。当`cwnd`到达该阀值后，就好像水管被关小了水龙头一样，减少拥塞状态。即当 **cwnd >ssthresh** 时，进入了**拥塞避免**算法。\n\n②、拥塞避免算法\n\n一般来说，慢启动阀值 ssthresh 是 65535 字节，`cwnd`到达**慢启动阀值**后\n\n- 每收到一个 ACK 时，cwnd = cwnd + 1/cwnd\n- 当每过一个 RTT 时，cwnd = cwnd + 1\n\n显然这是一个线性上升的算法，避免过快导致网络拥塞问题。\n\n接着上面慢启动的例子，假定 ssthresh 为 8 ：：\n\n- 当 8 个 ACK 应答确认到来时，每个确认增加 1/8，8 个 ACK 确认 cwnd ⼀共增加 1，于是这⼀次能够发送 9 个 MSS ⼤⼩的数据，变成了线性增⻓。\n\n③、拥塞发生\n\n当网络拥塞发生**丢包**时，会有两种情况：\n\n- RTO 超时重传\n- 快速重传\n\n如果是发生了 **RTO 超时重传**，就会使用拥塞发生算法\n\n- 慢启动阀值 sshthresh = cwnd /2\n- cwnd 重置为 1\n- 进入新的慢启动过程\n\n这种方式就像是飙车的时候急刹车，还飞速倒车，这。。。\n\n其实还有更好的处理方式，就是**快速重传**。发送方收到 3 个连续重复的 ACK 时，就会快速地重传，不必等待 **RTO 超时**再重传。\n\n发⽣快速重传的拥塞发⽣算法：\n\n- 拥塞窗口大小 cwnd = cwnd/2\n- 慢启动阀值 ssthresh = cwnd\n- 进入快速恢复算法\n\n④、快速恢复\n\n快速重传和快速恢复算法一般同时使用。快速恢复算法认为，还有 3 个重复 ACK 收到，说明网络也没那么糟糕，所以没有必要像 RTO 超时那么强烈。\n\n正如前面所说，进入快速恢复之前，cwnd 和 sshthresh 已被更新：\n\n- cwnd = cwnd /2\n- sshthresh = cwnd\n\n然后，进⼊快速恢复算法如下：\n\n- cwnd = sshthresh + 3\n- 重传重复的那几个 ACK（即丢失的那几个数据包）\n- 如果再收到重复的 ACK，那么 cwnd = cwnd +1\n- 如果收到新数据的 ACK 后, cwnd = sshthresh。因为收到新数据的 ACK，表明恢复过程已经结束，可以再次进入了拥塞避免的算法了。"
         }
       ]
     },
@@ -485,7 +485,7 @@
         },
         {
           "question": "什么是重复 SACK（D-SACK）",
-          "answer": "D-SACK，英文是 Duplicate SACK，是在 SACK 的基础上做了一些扩展，主要用来告诉发送方，有哪些数据包，自己重复接受了。\n\nDSACK 的目的是帮助发送方判断，是否发生了包失序、ACK 丢失、包重复或伪重传。让 TCP 可以更好的做网络流控。\n\n例如 ACK 丢包导致的数据包重复：\n\n- 接收⽅发给发送⽅的两个 ACK 确认应答都丢失了，所以发送⽅超时后，重传第⼀个数据包（3000 ~\n\n3499）\n\n- 于是接收⽅发现数据是重复收到的，于是回了⼀个 **SACK = 3000~3500**，告诉「发送⽅」 3000~3500 的数据早已被接收了，因为 ACK 都到了 4000 了，已经意味着 4000 之前的所有数据都已收到，所以这个 SACK 就代表着 D-SACK 。这样发送⽅就知道了，数据没有丢，是接收⽅的 ACK 确认报⽂丢了。\n\n> 1. [二哥编程星球](https://javabetter.cn/zhishixingqiu/)球友[枕云眠美团 AI 面试原题](https://t.zsxq.com/BaHOh)：解释一下TCP的超时重传机制"
+          "answer": "D-SACK，英文是 Duplicate SACK，是在 SACK 的基础上做了一些扩展，主要用来告诉发送方，有哪些数据包，自己重复接受了。\n\nDSACK 的目的是帮助发送方判断，是否发生了包失序、ACK 丢失、包重复或伪重传。让 TCP 可以更好的做网络流控。\n\n例如 ACK 丢包导致的数据包重复：\n\n- 接收⽅发给发送⽅的两个 ACK 确认应答都丢失了，所以发送⽅超时后，重传第⼀个数据包（3000 ~\n\n3499）\n\n- 于是接收⽅发现数据是重复收到的，于是回了⼀个 **SACK = 3000~3500**，告诉「发送⽅」 3000~3500 的数据早已被接收了，因为 ACK 都到了 4000 了，已经意味着 4000 之前的所有数据都已收到，所以这个 SACK 就代表着 D-SACK 。这样发送⽅就知道了，数据没有丢，是接收⽅的 ACK 确认报⽂丢了。\n\n> 1. 二哥编程星球球友枕云眠美团 AI 面试原题：解释一下TCP的超时重传机制"
         }
       ]
     },
@@ -500,7 +500,7 @@
       "id": "network-044",
       "section": "TCP",
       "question": "一个TCP连接可以发送多少次HTTP请求?（补充）",
-      "answer": ">2024年05月24日新增\n\n一个 TCP 连接可以发送多少次 HTTP 请求，取决于 HTTP 协议的版本。\n\n在 HTTP/1.0 中，每个 HTTP 请求-响应使用一个单独的 TCP 连接。这意味着每次发送 HTTP 请求都需要建立一个新的 TCP 连接。\n\nHTTP/1.1 引入了持久连接（Persistent Connection），默认情况下允许在一个 TCP 连接上发送多个 HTTP 请求。\n\n通过使用 `Connection: keep-alive` 头部实现，保持连接打开状态，直到明确关闭为止。这极大地提高了效率，因为无需为每个请求都建立新的连接。\n\n此外，HTTP/1.1 支持请求管道化（Pipelining），允许客户端在收到前一个响应之前发送多个请求。\n\nHTTP/2 进一步优化了连接复用，允许在单个 TCP 连接上同时发送多个请求和响应，这些请求和响应被分割成帧并通过流传输。HTTP/2 的多路复用（Multiplexing）机制显著提高了并发性能和资源利用效率。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的字节跳动面经同学 1 技术二面面试原题：一个TCP连接可以发送多少次HTTP请求?\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": ">2024年05月24日新增\n\n一个 TCP 连接可以发送多少次 HTTP 请求，取决于 HTTP 协议的版本。\n\n在 HTTP/1.0 中，每个 HTTP 请求-响应使用一个单独的 TCP 连接。这意味着每次发送 HTTP 请求都需要建立一个新的 TCP 连接。\n\nHTTP/1.1 引入了持久连接（Persistent Connection），默认情况下允许在一个 TCP 连接上发送多个 HTTP 请求。\n\n通过使用 `Connection: keep-alive` 头部实现，保持连接打开状态，直到明确关闭为止。这极大地提高了效率，因为无需为每个请求都建立新的连接。\n\n此外，HTTP/1.1 支持请求管道化（Pipelining），允许客户端在收到前一个响应之前发送多个请求。\n\nHTTP/2 进一步优化了连接复用，允许在单个 TCP 连接上同时发送多个请求和响应，这些请求和响应被分割成帧并通过流传输。HTTP/2 的多路复用（Multiplexing）机制显著提高了并发性能和资源利用效率。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -519,7 +519,7 @@
         },
         {
           "question": "如何保证消息的不丢失？",
-          "answer": "对于 TCP 协议来说，如果数据包在传输过程中丢失，TCP 协议会自动进行重传。\n\n而对于 UDP 协议来说，我们可以通过应用层的重传机制来保证消息的不丢失。当接收方收到消息后，返回一个确认信息给发送方，如果发送方在一定时间内没有收到确认信息，就重新发送消息。\n\n同时，每个消息都附带一个唯一的序列号，接收方根据序列号判断是否有消息丢失，如果发现序列号不连续，就可以要求发送方重新发送。这样还可以防止消息重复。\n\n当然了，消息持久化也很重要，可以将消息保存在服务器或者本地的数据库中，即使在网络中断或者其他异常情况下，也能从数据库中恢复消息。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为一面原题：说下 TCP 和 UDP 的区别？\n> 2. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的奇安信面经同学 1 Java 技术一面面试原题：tcp 和 udp 的区别？QQ 用的协议？它如何保证消息的不丢失？\n> 3. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的招商银行面经同学 6 招银网络科技面试原题：UDP和TCP的区别？\n> 4. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的得物面经同学 9 面试题目原题：介绍一下计网里面的tcp和udp协议"
+          "answer": "对于 TCP 协议来说，如果数据包在传输过程中丢失，TCP 协议会自动进行重传。\n\n而对于 UDP 协议来说，我们可以通过应用层的重传机制来保证消息的不丢失。当接收方收到消息后，返回一个确认信息给发送方，如果发送方在一定时间内没有收到确认信息，就重新发送消息。\n\n同时，每个消息都附带一个唯一的序列号，接收方根据序列号判断是否有消息丢失，如果发现序列号不连续，就可以要求发送方重新发送。这样还可以防止消息重复。\n\n当然了，消息持久化也很重要，可以将消息保存在服务器或者本地的数据库中，即使在网络中断或者其他异常情况下，也能从数据库中恢复消息。"
         }
       ]
     },
@@ -541,7 +541,7 @@
       "id": "network-048",
       "section": "UDP",
       "question": "DNS 为什么要用 UDP?",
-      "answer": "更准确地说，DNS 既使用 TCP 又使用 UDP。\n\n当进行区域传送（主域名服务器向辅助域名服务器传送变化的那部分数据）时会使用 TCP，因为数据同步传送的数据量比一个请求和应答的数据量要多，而 TCP 允许的报文长度更长，因此为了保证数据的正确性，会使用基于可靠连接的 TCP。\n\n当客户端想 DNS 服务器查询域名（域名解析）的时候，一般返回的内容不会超过 UDP 报文的最大长度，即 512 字节，用 UDP 传输时，不需要创建连接，从而大大提高了响应速度，但这要求域名解析服务器和域名服务器都必须自己处理超时和重传从而保证可靠性。\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": "更准确地说，DNS 既使用 TCP 又使用 UDP。\n\n当进行区域传送（主域名服务器向辅助域名服务器传送变化的那部分数据）时会使用 TCP，因为数据同步传送的数据量比一个请求和应答的数据量要多，而 TCP 允许的报文长度更长，因此为了保证数据的正确性，会使用基于可靠连接的 TCP。\n\n当客户端想 DNS 服务器查询域名（域名解析）的时候，一般返回的内容不会超过 UDP 报文的最大长度，即 512 字节，用 UDP 传输时，不需要创建连接，从而大大提高了响应速度，但这要求域名解析服务器和域名服务器都必须自己处理超时和重传从而保证可靠性。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -556,7 +556,7 @@
         },
         {
           "question": "举一个实际的例子来说明？",
-          "answer": "假设有两个设备 A 和 B 通过互联网通信，A 的 IP 地址是 192.168.1.1，B 的 IP 地址是 203.0.113.5。数据包的传输过程如下：\n\n①、设备 A 发送数据包：\n\n- 设备 A 创建一个 IP 数据包，设置源地址为 192.168.1.1，目的地址为 203.0.113.5，将要传输的数据放入数据部分。\n- 数据包封装后，通过本地网络发送到路由器。\n\n②、路由器转发数据包：\n\n- 路由器根据路由表查找目的地址 203.0.113.5，确定数据包的传输路径。\n- 数据包可能经过多个中间路由器，每个路由器都根据路由表选择下一跳，最终到达目标设备的网络。\n\n③、设备 B 接收数据包：\n\n- 设备 B 接收数据包，读取 IP 头部信息，验证数据包的完整性。\n- 并数据部分取出，交给上层协议处理（如 TCP 或 UDP）。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的华为面经同学 12 暑期实习一面面试原题：说说IP协议."
+          "answer": "假设有两个设备 A 和 B 通过互联网通信，A 的 IP 地址是 192.168.1.1，B 的 IP 地址是 203.0.113.5。数据包的传输过程如下：\n\n①、设备 A 发送数据包：\n\n- 设备 A 创建一个 IP 数据包，设置源地址为 192.168.1.1，目的地址为 203.0.113.5，将要传输的数据放入数据部分。\n- 数据包封装后，通过本地网络发送到路由器。\n\n②、路由器转发数据包：\n\n- 路由器根据路由表查找目的地址 203.0.113.5，确定数据包的传输路径。\n- 数据包可能经过多个中间路由器，每个路由器都根据路由表选择下一跳，最终到达目标设备的网络。\n\n③、设备 B 接收数据包：\n\n- 设备 B 接收数据包，读取 IP 头部信息，验证数据包的完整性。\n- 并数据部分取出，交给上层协议处理（如 TCP 或 UDP）。"
         }
       ]
     },
@@ -585,7 +585,7 @@
       "id": "network-053",
       "section": "IP",
       "question": "说下 ARP 协议的工作过程？",
-      "answer": "ARP（Address Resolution Protocol，地址解析协议）是网络通信中的一种协议，主要目的是将网络层的 IP 地址解析为链路层的 MAC 地址。\n\n①、ARP 请求\n\n当主机 A 要发送数据给主机 B 时，首先会在自己的 ARP 缓存中查找主机 B 的 MAC 地址。\n\n如果没有找到，主机 A 会向网络中广播一个 ARP 请求数据包，请求网络中的所有主机告诉它们的 MAC 地址；这个请求包含了请求设备和目标设备的 IP 和 MAC 地址。\n\n②、ARP 应答\n\n网络中的所有主机都会收到这个 ARP 请求，但只有主机 B 会回复 ARP 应答，告诉主机 A 自己的 MAC 地址。\n\n并且主机 B 会将主机 A 的 IP 和 MAC 地址映射关系缓存到自己的 ARP 缓存中，以便下次通信时直接使用。\n\n③、更新 ARP 缓存\n\n主机 A 收到主机 B 的 ARP 应答后，也会将主机 B 的 IP 和 MAC 地址映射关系缓存到自己的 ARP 缓存中。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的快手面经同学 7 Java 后端技术一面面试原题：说一下 ARP 协议的过程",
+      "answer": "ARP（Address Resolution Protocol，地址解析协议）是网络通信中的一种协议，主要目的是将网络层的 IP 地址解析为链路层的 MAC 地址。\n\n①、ARP 请求\n\n当主机 A 要发送数据给主机 B 时，首先会在自己的 ARP 缓存中查找主机 B 的 MAC 地址。\n\n如果没有找到，主机 A 会向网络中广播一个 ARP 请求数据包，请求网络中的所有主机告诉它们的 MAC 地址；这个请求包含了请求设备和目标设备的 IP 和 MAC 地址。\n\n②、ARP 应答\n\n网络中的所有主机都会收到这个 ARP 请求，但只有主机 B 会回复 ARP 应答，告诉主机 A 自己的 MAC 地址。\n\n并且主机 B 会将主机 A 的 IP 和 MAC 地址映射关系缓存到自己的 ARP 缓存中，以便下次通信时直接使用。\n\n③、更新 ARP 缓存\n\n主机 A 收到主机 B 的 ARP 应答后，也会将主机 B 的 IP 和 MAC 地址映射关系缓存到自己的 ARP 缓存中。",
       "subQuestions": []
     },
     {
@@ -606,7 +606,7 @@
       "id": "network-056",
       "section": "IP",
       "question": "说下 ping 的原理？",
-      "answer": "ping，**Packet Internet Groper**，一个网络工具，主要用来测试网络连接的可达性和延迟。\n\nPing 的过程主要基于 ICMP（Internet Control Message Protocol，互联网控制消息协议）实现，其基本过程包括：\n\n①、当执行 Ping 命令，如`ping javabetter.cn`，Ping 首先解析域名获取 IP 地址，然后向目标 IP 发送一个 ICMP Echo Request 消息。\n\n②、当目标 IP 收到 ICMP Echo Request 消息后，它会生成一个 ICMP Echo Reply 消息并返回，即 Ping 响应消息。\n\n③、发起 Ping 命令的设备接收到 ICMP Echo Reply 消息后，计算并显示从发送 Echo Request 到接收到 Echo Reply 的时间（通常称为往返时间 RTT，Round-Trip Time），以及可能的丢包情况。\n\nPing 通常会发送多个请求，以便提供平均响应时间和丢包率等信息，以便我们了解网络连接的质量。\n\n> 1. [Java 面试指南（付费）](https://javabetter.cn/zhishixingqiu/mianshi.html)收录的快手面经同学 7 Java 后端技术一面面试原题：说一下 Ping 的过程\n\nGitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https://github.com/itwanger/toBeBetterJavaer)》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[太赞了，GitHub 上标星 17000+ 的 Java 教程](https://javabetter.cn/overview/)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": "ping，**Packet Internet Groper**，一个网络工具，主要用来测试网络连接的可达性和延迟。\n\nPing 的过程主要基于 ICMP（Internet Control Message Protocol，互联网控制消息协议）实现，其基本过程包括：\n\n①、当执行 Ping 命令，如`ping javabetter.cn`，Ping 首先解析域名获取 IP 地址，然后向目标 IP 发送一个 ICMP Echo Request 消息。\n\n②、当目标 IP 收到 ICMP Echo Request 消息后，它会生成一个 ICMP Echo Reply 消息并返回，即 Ping 响应消息。\n\n③、发起 Ping 命令的设备接收到 ICMP Echo Reply 消息后，计算并显示从发送 Echo Request 到接收到 Echo Reply 的时间（通常称为往返时间 RTT，Round-Trip Time），以及可能的丢包情况。\n\nPing 通常会发送多个请求，以便提供平均响应时间和丢包率等信息，以便我们了解网络连接的质量。\n\nGitHub 上标星 17000+ 的开源知识库《二哥的 Java 进阶之路》第一版 PDF 终于来了！包括 Java 基础语法、数组&字符串、OOP、集合框架、Java IO、异常处理、Java 新特性、网络编程、NIO、并发编程、JVM 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：太赞了，GitHub 上标星 17000+ 的 Java 教程\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     },
     {
@@ -655,7 +655,7 @@
       "id": "network-063",
       "section": "网络安全",
       "question": "RSA 和 AES 算法有什么区别？",
-      "answer": "- **RSA**\n\n采用非对称加密的方式，采用公钥进行加密，私钥解密的形式。其私钥长度一般较长，由于需要大数的乘幂求模等运算，其运算速度较慢，不合适大量数据文件加密。\n\n- **AES**\n\n采用对称加密的方式，其秘钥长度最长只有 256 个比特，加密和解密速度较快，易于硬件实现。由于是对称加密，通信双方在进行数据传输前需要获知加密密钥。\n\n---\n\n_没有什么使我停留——除了目的，纵然岸旁有玫瑰、有绿荫、有宁静的港湾，我是不系之舟_。\n\n**系列内容**：\n\n- [面渣逆袭 Java SE 篇 👍](https://javabetter.cn/sidebar/sanfene/javase.html)\n- [面渣逆袭 Java 集合框架篇 👍](https://javabetter.cn/sidebar/sanfene/javathread.html)\n- [面渣逆袭 Java 并发编程篇 👍](https://javabetter.cn/sidebar/sanfene/collection.html)\n- [面渣逆袭 JVM 篇 👍](https://javabetter.cn/sidebar/sanfene/jvm.html)\n- [面渣逆袭 Spring 篇 👍](https://javabetter.cn/sidebar/sanfene/spring.html)\n- [面渣逆袭 Redis 篇 👍](https://javabetter.cn/sidebar/sanfene/redis.html)\n- [面渣逆袭 MyBatis 篇 👍](https://javabetter.cn/sidebar/sanfene/mybatis.html)\n- [面渣逆袭 MySQL 篇 👍](https://javabetter.cn/sidebar/sanfene/mysql.html)\n- [面渣逆袭操作系统篇 👍](https://javabetter.cn/sidebar/sanfene/os.html)\n- [面渣逆袭计算机网络篇 👍](https://javabetter.cn/sidebar/sanfene/network.html)\n- [面渣逆袭 RocketMQ 篇 👍](https://javabetter.cn/sidebar/sanfene/rocketmq.html)\n- [面渣逆袭分布式篇 👍](https://javabetter.cn/sidebar/sanfene/fenbushi.html)\n- [面渣逆袭微服务篇 👍](https://javabetter.cn/sidebar/sanfene/weifuwu.html)\n- [面渣逆袭设计模式篇 👍](https://javabetter.cn/sidebar/sanfene/shejimoshi.html)\n- [面渣逆袭 Linux 篇 👍](https://javabetter.cn/sidebar/sanfene/linux.html)\n- [面渣逆袭OpenClaw篇 👍](https://javabetter.cn/sidebar/sanfene/openclaw.html)\n- [面渣逆袭Skills篇 👍](https://javabetter.cn/sidebar/sanfene/skills.html)\n\n---\n\nGitHub 上标星 17000+ 的开源知识库《[面渣逆袭](https://github.com/itwanger/toBeBetterJavaer)》第二版 PDF 终于来了！包括 Java基础、Java 集合框架、Java 并发编程、JVM、Spring、Redis、MyBatis、MySQL、操作系统、计算机网络、RocketMQ、分布式、微服务、设计模式、Linux、OpenClaw 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：[面渣逆袭 2.0 版 PDF 发布，Java后端程序员必背，可能是 2026 年最好的八股文](https://paicoding.com/article/detail/2529100000262147)\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
+      "answer": "- **RSA**\n\n采用非对称加密的方式，采用公钥进行加密，私钥解密的形式。其私钥长度一般较长，由于需要大数的乘幂求模等运算，其运算速度较慢，不合适大量数据文件加密。\n\n- **AES**\n\n采用对称加密的方式，其秘钥长度最长只有 256 个比特，加密和解密速度较快，易于硬件实现。由于是对称加密，通信双方在进行数据传输前需要获知加密密钥。\n\n---\n\n_没有什么使我停留——除了目的，纵然岸旁有玫瑰、有绿荫、有宁静的港湾，我是不系之舟_。\n\n**系列内容**：\n\n- 面渣逆袭 Java SE 篇 👍\n- 面渣逆袭 Java 集合框架篇 👍\n- 面渣逆袭 Java 并发编程篇 👍\n- 面渣逆袭 JVM 篇 👍\n- 面渣逆袭 Spring 篇 👍\n- 面渣逆袭 Redis 篇 👍\n- 面渣逆袭 MyBatis 篇 👍\n- 面渣逆袭 MySQL 篇 👍\n- 面渣逆袭操作系统篇 👍\n- 面渣逆袭计算机网络篇 👍\n- 面渣逆袭 RocketMQ 篇 👍\n- 面渣逆袭分布式篇 👍\n- 面渣逆袭微服务篇 👍\n- 面渣逆袭设计模式篇 👍\n- 面渣逆袭 Linux 篇 👍\n- 面渣逆袭OpenClaw篇 👍\n- 面渣逆袭Skills篇 👍\n\n---\n\nGitHub 上标星 17000+ 的开源知识库《面渣逆袭》第二版 PDF 终于来了！包括 Java基础、Java 集合框架、Java 并发编程、JVM、Spring、Redis、MyBatis、MySQL、操作系统、计算机网络、RocketMQ、分布式、微服务、设计模式、Linux、OpenClaw 等等，共计 32 万余字，500+张手绘图，可以说是通俗易懂、风趣幽默……详情戳：面渣逆袭 2.0 版 PDF 发布，Java后端程序员必背，可能是 2026 年最好的八股文\n\n微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。",
       "subQuestions": []
     }
   ]
