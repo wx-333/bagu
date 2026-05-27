@@ -1,0 +1,106 @@
+[
+  {
+    "id": "javase",
+    "name": "Java基础",
+    "icon": "☕",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/javase.md",
+    "questionCount": 57,
+    "starCount": 10
+  },
+  {
+    "id": "collection",
+    "name": "集合框架",
+    "icon": "📦",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/collection.md",
+    "questionCount": 30,
+    "starCount": 7
+  },
+  {
+    "id": "javathread",
+    "name": "并发编程",
+    "icon": "🧵",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/javathread.md",
+    "questionCount": 73,
+    "starCount": 25
+  },
+  {
+    "id": "jvm",
+    "name": "JVM",
+    "icon": "🔧",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/jvm.md",
+    "questionCount": 56,
+    "starCount": 13
+  },
+  {
+    "id": "spring",
+    "name": "Spring",
+    "icon": "🌱",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/spring.md",
+    "questionCount": 41,
+    "starCount": 15
+  },
+  {
+    "id": "mybatis",
+    "name": "MyBatis",
+    "icon": "🗃️",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/mybatis.md",
+    "questionCount": 24,
+    "starCount": 0
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "icon": "🐬",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/mysql.md",
+    "questionCount": 84,
+    "starCount": 32
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "icon": "🔴",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/redis.md",
+    "questionCount": 57,
+    "starCount": 13
+  },
+  {
+    "id": "rocketmq",
+    "name": "RocketMQ",
+    "icon": "🚀",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/rocketmq.md",
+    "questionCount": 24,
+    "starCount": 0
+  },
+  {
+    "id": "network",
+    "name": "计算机网络",
+    "icon": "🌐",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/network.md",
+    "questionCount": 63,
+    "starCount": 4
+  },
+  {
+    "id": "os",
+    "name": "操作系统",
+    "icon": "💻",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/os.md",
+    "questionCount": 34,
+    "starCount": 0
+  },
+  {
+    "id": "weifuwu",
+    "name": "微服务",
+    "icon": "☁️",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/weifuwu.md",
+    "questionCount": 33,
+    "starCount": 0
+  },
+  {
+    "id": "fenbushi",
+    "name": "分布式",
+    "icon": "🔗",
+    "source": "https://github.com/itwanger/toBeBetterJavaer/blob/master/docs/src/sidebar/sanfene/fenbushi.md",
+    "questionCount": 13,
+    "starCount": 0
+  }
+]
